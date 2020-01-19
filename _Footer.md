@@ -1,3 +1,6 @@
-# Tilgangur:#  Hanna hulstur utanum Arduino tölvu sem vendar hanna, ásat því að hægt væri að opna og loka auðveldlega þótt talvan væri fest við botninn
+# Tilgangur:
+Hanna hulstur utanum Arduino tölvu sem vendar hanna, ásat því að hægt væri að opna og loka auðveldlega þótt talvan væri fest við botninn
 
-# Vandamál:# 
+# Vandamál:
+* Ónáhvæmni géttur verið í bæði prentun og hönnunar forriti og því eru öll gött gérð miað við að það þurfi að þjala þau til svo hann passi
+* Passa þurfit að hilja ekki teingimöguleika og því eru gött á loki og ekki nein framhlið
