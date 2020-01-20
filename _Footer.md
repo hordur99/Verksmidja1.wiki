@@ -4,7 +4,11 @@ Hanna hulstur utanum Arduino tölvu sem vendar hanna, ásat því að hægt vær
 # Vandamál:
 * Ónáhvæmni géttur verið í bæði prentun og hönnunar forriti og því eru öll gött gérð miað við að það þurfi að þjala þau til svo hann passi
 * Passa þurfit að hilja ekki teingimöguleika og því eru gött á loki og ekki nein framhlið
-https://www.tinkercad.com/things/7kvf0v9DSpQ
+
+<a href="https://github.com/hordur99/Verksmidja1/blob/master/Honnun.stl"> Hönnuninn</a>
+
+<a href="https://www.tinkercad.com/things/7kvf0v9DSpQ"> Download</a>
+
 ![](https://github.com/hordur99/Verksmidja1/blob/master/Bakk.PNG)
 ![](https://github.com/hordur99/Verksmidja1/blob/master/Bottn.PNG)
 ![](https://github.com/hordur99/Verksmidja1/blob/master/Hlidar.PNG)
