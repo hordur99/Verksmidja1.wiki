@@ -9,7 +9,7 @@ Hanna hulstur utanum Arduino tölvu sem vendar hanna, ásat því að hægt vær
 
 <a href="https://www.tinkercad.com/things/7kvf0v9DSpQ"> Hönnuninn</a>
 
-<a href="https://github.com/hordur99/Verksmidja1/blob/master/Honnun.stl"> Download</a>
+<a href="https://github.com/hordur99/Verksmidja1/blob/master/Adruino%20H%C3%B6niun.stl"> Download</a>
 
 
 ![](https://github.com/hordur99/Verksmidja1/blob/master/Bakk.PNG)
