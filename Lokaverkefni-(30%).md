@@ -7,3 +7,14 @@ sem hann fær straum
 iii)munurinn er sá að analog pinarnir gétta lesið skilaboð frá skinjurum
 
 iv)
+
+
+2. Pushbutton (Digital Input) í TinkerCad Projects
+
+i)Peran logar stöðugt hvort sem þú ýttir á takkan eða ekki því þú ert búinn að búa til beina laið fyrir spenu í kringum takkan
+
+ii)Því ef hann er ekki teingdur við G þá er stiðsa leiðinn í G beint í gégnuperuna og hunsar því takkan
+
+iii)Það er gért með því að breita if (buttonState == HIGH) í   if (buttonState == LOW)
+
+[linkur á tinkercad lausn fyrir part tvö](https://www.tinkercad.com/things/hdxo790joOp)
