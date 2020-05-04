@@ -20,7 +20,7 @@ iii)Það er gért með því að breita if (buttonState == HIGH) í   if (butto
 
 [linkur á tinkercad lausn fyrir part 2](https://www.tinkercad.com/things/hdxo790joOp)
 
-3.Potentiometer (Analog Input) í TinkerCad Projects
+3. Potentiometer (Analog Input) í TinkerCad Projects
 
 i)ADC er leið til að breita spennu í formi volta yfir í heiltölu gildi á bilinu 0-1023 með því að takka mældan spennu og deila með 1024 og géfa honum gildi eftir hversu of hámarks straumur tækis (5V í þessu tilfelli) deilt með 1024 geingur upp í (námundað að næstu heiltölu)
 
