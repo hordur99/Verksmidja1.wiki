@@ -32,6 +32,8 @@ ii)Þar sem digital mælir hvor það sé líttil eða mikkil spenna á kerfinu 
 
 i)
 
+[linkur á tinkercad lausn fyrir part 4](https://www.tinkercad.com/things/kiETJelTaVA)
+
 5. Photoresistor (Analog Input) í TinkerCad Projects 
 
 i)
