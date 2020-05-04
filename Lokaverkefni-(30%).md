@@ -18,13 +18,15 @@ ii)Því ef hann er ekki teingdur við G þá er stiðsa leiðinn í G beint í 
 
 iii)Það er gért með því að breita if (buttonState == HIGH) í   if (buttonState == LOW)
 
-[linkur á tinkercad lausn fyrir part tvö](https://www.tinkercad.com/things/hdxo790joOp)
+[linkur á tinkercad lausn fyrir part 2](https://www.tinkercad.com/things/hdxo790joOp)
 
 3.Potentiometer (Analog Input) í TinkerCad Projects
 
-i)
+i)ADC er leið til að breita spennu í formi volta yfir í heiltölu gildi á bilinu 0-1023 með því að takka mældan spennu og deila með 1024 og géfa honum gildi eftir hversu of hámarks straumur tækis (5V í þessu tilfelli) deilt með 1024 geingur upp í (námundað að næstu heiltölu)
 
-ii)
+ii)Þar sem digital mælir hvor það sé líttil eða mikkil spenna á kerfinu og géfur true eða false gildi mundi það að teingja digital output við analog input géfa annað hvort hára tölur eða lágar tölur eftir stöðu digital out put sins en ekki neinar tölur fyrir miðju saklans
+
+[linkur á tinkercad lausn fyrir part 3](https://www.tinkercad.com/things/2yKOCkPtD1h)
 
 4. Using the Serial Monitor í TinkerCad Projects
 
