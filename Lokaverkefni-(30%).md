@@ -30,7 +30,7 @@ ii)Þar sem digital mælir hvor það sé líttil eða mikkil spenna á kerfinu 
 
 4. Using the Serial Monitor í TinkerCad Projects
 
-i)
+i) Serial.begin(9600) er hversu oft á sekúndu Arduino og tölfan sem hann er teingdur við sendir skilaboð á milli sín, nánar til tekið hversu mörg 0 og 1 í binery kóðum eru send á milli. Með því að hækka töluna aukum við hraðan sem þau reina að sinna samskiptum og minkum þann hraða með því að minka töluna
 
 [linkur á tinkercad lausn fyrir part 4](https://www.tinkercad.com/things/kiETJelTaVA)
 
