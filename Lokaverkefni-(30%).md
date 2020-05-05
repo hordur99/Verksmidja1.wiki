@@ -42,9 +42,32 @@ i) Í map fallinu í dæminu eru 5 filkki, first er hvaðan inputið kemur, anna
 
 6. Ultrasonic Distance Sensor í TinkerCad Projects
 
-i)
+i) Þar sem upprunalegi kóðinn vinur með cm sem gruninn að útreikningum þarf aðeins að breita kóðanum frá:
 
-ii)
+>{  
+ // set threshold distance to activate LEDs  
+distanceThreshold = 350;  
+// measure the ping time in cm  
+  cm = 0.01723 * readUltrasonicDistance(7, 6);  
+  // convert to inches by dividing by 2.54  
+  inches = (cm / 2.54);  
+  Serial.print(cm);  
+  Serial.print("cm, ");  
+  Serial.print(inches);  
+  Serial.println("in");  
+
+í
+
+> distanceThreshold = 350;  
+  cm = 0.01723 * readUltrasonicDistance(7, 6);  
+  Serial.println(cm);  
+  Serial.print("cm");  
+
+
+ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eftir að skinjarinn klára að senda inn gögnin og géfur gildið núll ef hann nær því ekki innan tíma
+
+[linkur á tinkercad lausn fyrir part 5](https://www.tinkercad.com/things/4itH5JzdE3D)
+
 
 7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects
 
