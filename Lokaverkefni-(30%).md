@@ -66,7 +66,7 @@ distanceThreshold = 350;
 
 ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eftir að skinjarinn klára að senda inn gögnin og géfur gildið núll ef hann nær því ekki innan tíma
 
-[linkur á tinkercad lausn fyrir part 5](https://www.tinkercad.com/things/4itH5JzdE3D)
+[linkur á tinkercad lausn fyrir part 6](https://www.tinkercad.com/things/4itH5JzdE3D)
 
 
 7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects
@@ -75,3 +75,4 @@ i)
 
 ii)
 
+[linkur á tinkercad lausn fyrir part 7](https://www.tinkercad.com/things/0genZGkwjNR)
