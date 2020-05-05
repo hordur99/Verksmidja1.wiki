@@ -71,8 +71,8 @@ ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eft
 
 7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects
 
-i)
+i)"duty cycle" er hlutfall tíma sem signall er í ganagi og teingist tíðni á þá vegu að það skapar sveiplur sem hægt er að mæla sem frequency með því að telja topa (signal í gangi) á fyrir fram áhveðnum tíma eins og einni sekúndu 
 
-ii)
+ii)Þar sem frequency 
 
 [linkur á tinkercad lausn fyrir part 7](https://www.tinkercad.com/things/0genZGkwjNR)
