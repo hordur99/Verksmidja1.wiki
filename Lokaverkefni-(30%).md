@@ -36,7 +36,7 @@ i) Serial.begin(9600) er hversu oft á sekúndu Arduino og tölfan sem hann er t
 
 5. Photoresistor (Analog Input) í TinkerCad Projects 
 
-i)
+i) Í map fallinu í dæminu eru 5 filkki, first er hvaðan inputið kemur, annað er hvað er lægsta input sem má búast við, þriðja er hvað er hægsta input sem má búast við, fjórða er hvað er lægsta output sem á að senda út og fimmta er hæðsta output sem á að senda út. Fallið aðlagar svo input tölurnar að output tölum á viðeignandi billi. Ástæðan fyrir 0-255 bilinu er að LED sem eru notaðar í þessu tilfelli hafa 256 stillingar frá núll verandi slögt og 255 alveg kveikt
 
 6. Ultrasonic Distance Sensor í TinkerCad Projects
 
