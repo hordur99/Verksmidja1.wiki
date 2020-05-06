@@ -24,6 +24,7 @@ iii)Það er gért með því að breita if (buttonState == HIGH) í   if (butto
 
 [linkur á Youtube af byggðu lausninni fyrir part 2 (B)](https://youtu.be/pZbDdxL2y-o)
 
+[linkur á Youtube af simulation lausninni fyrir part 2](https://youtu.be/SMOV--6oIyk)
 
 3. Potentiometer (Analog Input) í TinkerCad Projects
 
@@ -35,6 +36,8 @@ ii)Þar sem digital mælir hvor það sé líttil eða mikkil spenna á kerfinu 
 
 [linkur á Youtube af byggðu lausninni fyrir part 3](https://youtu.be/YMOJrkYtqjI)
 
+[linkur á Youtube af simulation lausninni fyrir part 3](https://youtu.be/XjhSMp4q4sE)
+
 4. Using the Serial Monitor í TinkerCad Projects
 
 i) Serial.begin(9600) er hversu oft á sekúndu Arduino og tölfan sem hann er teingdur við sendir skilaboð á milli sín, nánar til tekið hversu mörg 0 og 1 í binery kóðum eru send á milli. Með því að hækka töluna aukum við hraðan sem þau reina að sinna samskiptum og minkum þann hraða með því að minka töluna
@@ -45,6 +48,9 @@ i) Serial.begin(9600) er hversu oft á sekúndu Arduino og tölfan sem hann er t
 
 [linkur á Youtube af byggðu lausninni fyrir part 4 (B)](https://youtu.be/9FoxfeyASto)
 
+[linkur á Youtube af simulation lausninni fyrir part 4](https://youtu.be/Y6enxMqOwZs)
+
+
 5. Photoresistor (Analog Input) í TinkerCad Projects 
 
 i) Í map fallinu í dæminu eru 5 filkki, first er hvaðan inputið kemur, annað er hvað er lægsta input sem má búast við, þriðja er hvað er hægsta input sem má búast við, fjórða er hvað er lægsta output sem á að senda út og fimmta er hæðsta output sem á að senda út. Fallið aðlagar svo input tölurnar að output tölum á viðeignandi billi. Ástæðan fyrir 0-255 bilinu er að LED sem eru notaðar í þessu tilfelli hafa 256 stillingar frá núll verandi slögt og 255 alveg kveikt
@@ -54,6 +60,9 @@ i) Í map fallinu í dæminu eru 5 filkki, first er hvaðan inputið kemur, anna
 [linkur á Youtube af byggðu lausninni fyrir part 5 (A)](https://youtu.be/wrkPz7s63S0)
 
 [linkur á Youtube af byggðu lausninni fyrir part 5 (B)](https://youtu.be/B6uNdz0E9Ic)
+
+[linkur á Youtube af simulation lausninni fyrir part 5](https://youtu.be/O5D9DSaFcxY)
+
 
 6. Ultrasonic Distance Sensor í TinkerCad Projects
 
@@ -85,6 +94,9 @@ ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eft
 
 [linkur á Youtube af byggðu lausninni fyrir part 6](https://youtu.be/4nWi4G0ITto)
 
+[linkur á Youtube af simulation lausninni fyrir part 6](https://youtu.be/Uy_kXe-G2zY)
+
+
 7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects
 
 i)"duty cycle" er hlutfall tíma sem signall er í ganagi og teingist tíðni á þá vegu að það skapar sveiplur sem hægt er að mæla sem frequency með því að telja topa (signal í gangi) á fyrir fram áhveðnum tíma eins og einni sekúndu 
@@ -94,3 +106,6 @@ ii)Þar sem frequency er hve oft að hlutur gérist á tilteknum tíma eing og h
 [linkur á tinkercad lausn fyrir part 7](https://www.tinkercad.com/things/0genZGkwjNR)
 
 [linkur á Youtube af byggðu lausninni fyrir part 7](https://youtu.be/rt9eiic29Zc)
+
+[linkur á Youtube af simulation lausninni fyrir part 7](https://youtu.be/s_um1ScxYx8)
+
