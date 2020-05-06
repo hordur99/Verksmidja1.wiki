@@ -73,6 +73,6 @@ ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eft
 
 i)"duty cycle" er hlutfall tíma sem signall er í ganagi og teingist tíðni á þá vegu að það skapar sveiplur sem hægt er að mæla sem frequency með því að telja topa (signal í gangi) á fyrir fram áhveðnum tíma eins og einni sekúndu 
 
-ii)Þar sem frequency 
+ii)Þar sem frequency er hve oft að hlutur gérist á tilteknum tíma eing og hve oft tölva senir út bitt á meðann forrit er í gangi og er hægt að breita því í herts með því að deila eða margfalda með mismuninum á tímanumnum í frequency og sekúndu til að fynna hve oft þaða gérðist á sekúndu
 
 [linkur á tinkercad lausn fyrir part 7](https://www.tinkercad.com/things/0genZGkwjNR)
