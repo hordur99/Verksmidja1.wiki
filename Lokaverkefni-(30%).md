@@ -20,6 +20,11 @@ iii)Það er gért með því að breita if (buttonState == HIGH) í   if (butto
 
 [linkur á tinkercad lausn fyrir part 2](https://www.tinkercad.com/things/hdxo790joOp)
 
+[linkur á Youtube af byggðu lausninni fyrir part 2 (A)](https://youtu.be/Mns2lb9X4bY)
+
+[linkur á Youtube af byggðu lausninni fyrir part 2 (B)](https://youtu.be/pZbDdxL2y-o)
+
+
 3. Potentiometer (Analog Input) í TinkerCad Projects
 
 i)ADC er leið til að breita spennu í formi volta yfir í heiltölu gildi á bilinu 0-1023 með því að takka mældan spennu og deila með 1024 og géfa honum gildi eftir hversu of hámarks straumur tækis (5V í þessu tilfelli) deilt með 1024 geingur upp í (námundað að næstu heiltölu)
@@ -28,17 +33,27 @@ ii)Þar sem digital mælir hvor það sé líttil eða mikkil spenna á kerfinu 
 
 [linkur á tinkercad lausn fyrir part 3](https://www.tinkercad.com/things/2yKOCkPtD1h)
 
+[linkur á Youtube af byggðu lausninni fyrir part 3](https://youtu.be/YMOJrkYtqjI)
+
 4. Using the Serial Monitor í TinkerCad Projects
 
 i) Serial.begin(9600) er hversu oft á sekúndu Arduino og tölfan sem hann er teingdur við sendir skilaboð á milli sín, nánar til tekið hversu mörg 0 og 1 í binery kóðum eru send á milli. Með því að hækka töluna aukum við hraðan sem þau reina að sinna samskiptum og minkum þann hraða með því að minka töluna
 
 [linkur á tinkercad lausn fyrir part 4](https://www.tinkercad.com/things/kiETJelTaVA)
 
+[linkur á Youtube af byggðu lausninni fyrir part 4 (A)](https://youtu.be/-TioiOOuObI)
+
+[linkur á Youtube af byggðu lausninni fyrir part 4 (B)](https://youtu.be/9FoxfeyASto)
+
 5. Photoresistor (Analog Input) í TinkerCad Projects 
 
 i) Í map fallinu í dæminu eru 5 filkki, first er hvaðan inputið kemur, annað er hvað er lægsta input sem má búast við, þriðja er hvað er hægsta input sem má búast við, fjórða er hvað er lægsta output sem á að senda út og fimmta er hæðsta output sem á að senda út. Fallið aðlagar svo input tölurnar að output tölum á viðeignandi billi. Ástæðan fyrir 0-255 bilinu er að LED sem eru notaðar í þessu tilfelli hafa 256 stillingar frá núll verandi slögt og 255 alveg kveikt
 
 [linkur á tinkercad lausn fyrir part 5](https://www.tinkercad.com/things/ftuTHde2sQA)
+
+[linkur á Youtube af byggðu lausninni fyrir part 5 (A)](https://youtu.be/wrkPz7s63S0)
+
+[linkur á Youtube af byggðu lausninni fyrir part 5 (B)](https://youtu.be/B6uNdz0E9Ic)
 
 6. Ultrasonic Distance Sensor í TinkerCad Projects
 
@@ -68,6 +83,7 @@ ii)timeout í þessu falli er hve margar millí sekíntur Arduinoinn bíður eft
 
 [linkur á tinkercad lausn fyrir part 6](https://www.tinkercad.com/things/4itH5JzdE3D)
 
+[linkur á Youtube af byggðu lausninni fyrir part 6](https://youtu.be/4nWi4G0ITto)
 
 7. Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects
 
@@ -76,3 +92,5 @@ i)"duty cycle" er hlutfall tíma sem signall er í ganagi og teingist tíðni á
 ii)Þar sem frequency er hve oft að hlutur gérist á tilteknum tíma eing og hve oft tölva senir út bitt á meðann forrit er í gangi og er hægt að breita því í herts með því að deila eða margfalda með mismuninum á tímanumnum í frequency og sekúndu til að fynna hve oft þaða gérðist á sekúndu
 
 [linkur á tinkercad lausn fyrir part 7](https://www.tinkercad.com/things/0genZGkwjNR)
+
+[linkur á Youtube af byggðu lausninni fyrir part 7](https://youtu.be/rt9eiic29Zc)
