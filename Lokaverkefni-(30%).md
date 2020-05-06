@@ -5,9 +5,9 @@ i) Það sem sínt er á myndinni er Onboard Power Supply sem hefur það hlutve
 ii)Það sem er sérstakt við gagnapina 13 er að hann er teingdur við L LED í arduino og hveikir og slekur á L LED eftir því 
 sem hann fær straum
 
-iii)munurinn er sá að analog pinarnir gétta lesið skilaboð frá skinjurum
+iii)Munurinn er sá að analog pinarnir gétta lesið skilaboð frá skinjurum sem tölur á meðan að digtial géfur alltaf bara on of signaæ sem fer eftir hvort spenann sé há eða lág
 
-iv)
+iv)PWM pinar eru digtial pinar getta líkt eftir analog pinum meða því að kveikja og slökva á fullum straum til að skappa bylgju hreifingu af orku sem líkir eftir lægri straum
 
 
 2. Pushbutton (Digital Input) í TinkerCad Projects
